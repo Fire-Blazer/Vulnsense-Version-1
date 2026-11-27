@@ -1,0 +1,40 @@
+{
+  "name": "vulnsense",
+  "displayName": "Vulnsense",
+  "description": "Real-time XSS vulnerability scanner and hazard alerter for JavaScript and SQL code.",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.93.0"
+  },
+  "categories": [
+    "Linters",
+    "Programming Languages",
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "vulnsense.analyzeInput",
+        "title": "Vulnsense: Analyze Code Input for XSS"
+      },
+      {
+        "command": "vulnsense.showHazardDetails",
+        "title": "Vulnsense: Show Latest Hazard Details"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/vscode": "^1.146.0",
+    "typescript": "^5.9.3"
+  }
+}
